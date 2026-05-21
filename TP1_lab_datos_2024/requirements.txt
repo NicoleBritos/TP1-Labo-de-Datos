@@ -1,0 +1,6 @@
+pandas
+inline_sql
+pandasql
+numpy
+matplotlib 
+seaborn
